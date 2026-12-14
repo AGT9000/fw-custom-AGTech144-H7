@@ -3,4 +3,4 @@
 //
 
 #define SIGNATURE_HASH 2679975335
-#define TS_SIGNATURE "rusEFI main.2026.12.13.agtech-Pro144.2679975335"
+#define TS_SIGNATURE "rusEFI main.2026.12.14.agtech-Pro144.2679975335"
